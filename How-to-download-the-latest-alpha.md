@@ -1,5 +1,3 @@
-### 🚀 How to Download Latest Alpha
-
 Alpha builds are ready roughly one minute after a code change.
 
 1. **Go to Actions:** Open the [[GitHub Actions build.yml](https://github.com/Pavle012/Skakavi-krompir/actions/workflows/build.yml)](https://github.com/Pavle012/Skakavi-krompir/actions/workflows/build.yml) page.
