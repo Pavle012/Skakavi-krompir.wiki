@@ -9,4 +9,4 @@ Alpha builds are ready roughly one minute after a code change.
 
 
 > [!IMPORTANT]
-> You **must be logged into GitHub** to download artifacts. If you don't have an account, grab the latest stable [[Release](https://www.google.com/search?q=https://github.com/Pavle012/Skakavi-krompir/releases)](https://www.google.com/search?q=https://github.com/Pavle012/Skakavi-krompir/releases)
+> You **must be logged into GitHub** to download artifacts. If you don't have an account, grab the latest [stable release](https://www.google.com/search?q=https://github.com/Pavle012/Skakavi-krompir/releases)
