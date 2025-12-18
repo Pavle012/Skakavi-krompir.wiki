@@ -1,6 +1,6 @@
 Alpha builds are ready roughly one minute after a code change.
 
-1. **Go to Actions:** Open the [[GitHub Actions build.yml](https://github.com/Pavle012/Skakavi-krompir/actions/workflows/build.yml)](https://github.com/Pavle012/Skakavi-krompir/actions/workflows/build.yml) page.
+1. **Go to Actions:** Open the [GitHub Actions build.yml](https://github.com/Pavle012/Skakavi-krompir/actions/workflows/build.yml) page.
 2. **Select Build:** Click on the most recent run at the top of the list.
 3. **Download Artifacts:** Scroll down to the **Artifacts** section.
 * **Windows:** Download the `.exe` file.
