@@ -4,7 +4,7 @@ Alpha builds are ready roughly 6 minutes for Linux and 16 minutes for Windows af
 2. **Select Build:** Click on the most recent run at the top of the list.
 3. **Download Artifacts:** Scroll down to the **Artifacts** section.
 * **Windows:** Download the `.exe` file.
-* **Linux:** Download the extensionless file and chmod +x it.
+* **Linux:** Download the extensionless file and `chmod +x` it.
 
 
 
